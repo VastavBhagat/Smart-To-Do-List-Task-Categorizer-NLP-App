@@ -1,0 +1,22 @@
+# Core app
+streamlit>=1.36.0
+pandas>=2.0.0
+numpy>=1.26.0
+
+# NLP preprocessing — fuzzy token canonicalisation
+rapidfuzz>=3.0.0
+
+# OCR
+pillow>=10.0.0
+pytesseract>=0.3.10
+
+# PDF text extraction (PyMuPDF is primary; pdfminer.six is fallback)
+PyMuPDF>=1.23.0
+pdfminer.six>=20221105
+
+# Date/time + parsing helpers (used by core modules)
+python-dateutil>=2.8.2
+regex>=2023.0.0
+
+# Charts (Streamlit's built-ins are fine, but keep plotly for optional visuals)
+plotly>=5.18.0
