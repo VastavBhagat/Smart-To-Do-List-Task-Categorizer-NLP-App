@@ -1,6 +1,6 @@
 # Smart To-Do List & Task Categorizer
 
-> An NLP-powered productivity app that turns plain-English sentences into structured, categorised, deadline-aware tasks — with support for typed input, OCR from images, and PDF ingestion.
+> An NLP-powered productivity app that turns plain-English sentences into structured, categorised, deadline-aware tasks with support for typed input, OCR from images, and PDF ingestion.
 
 [![Python](https://img.shields.io/badge/Python-3.9%2B-blue?logo=python&logoColor=white)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.36%2B-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
@@ -36,20 +36,20 @@ No tags. No dropdowns. Just plain English.
 | Method | Description |
 |--------|-------------|
 | **Type / Paste** | Single-line or bulk multi-line task entry |
-| **Image OCR** | Upload a photo or screenshot — Tesseract extracts the text |
-| **PDF Ingestion** | Upload a PDF — the app filters task-like sentences and suggests entries |
+| **Image OCR** | Upload a photo or screenshot Tesseract extracts the text |
+| **PDF Ingestion** | Upload a PDF the app filters task-like sentences and suggests entries |
 
 ### NLP Pipeline
-- **Preprocessing** — fuzzy-matches typos against canonical day/month names (`rapidfuzz`)
-- **Deadline Extraction** — parses relative dates (*tomorrow*, *next Monday*), explicit dates (*15/06*), and time anchors (*3pm*, *noon*, *morning*)
-- **Named Entity Recognition** — extracts emails, people (titles like Dr/Prof, "with Name"), projects, locations, and times via regex
-- **Classification** — keyword-voting across **8 categories**: Work, Study, Personal, Project, Errands, Health, Finance, Shopping
+- **Preprocessing** fuzzy-matches typos against canonical day/month names (`rapidfuzz`)
+- **Deadline Extraction** parses relative dates (*tomorrow*, *next Monday*), explicit dates (*15/06*), and time anchors (*3pm*, *noon*, *morning*)
+- **Named Entity Recognition** extracts emails, people (titles like Dr/Prof, "with Name"), projects, locations, and times via regex
+- **Classification** keyword-voting across **8 categories**: Work, Study, Personal, Project, Errands, Health, Finance, Shopping
 
 ### Task Management
-- **Task Board** — view, filter by category, toggle deadline-only view, mark tasks Done / Undo
-- **Inline editor** — edit text, category, and deadline directly on the board
-- **Auto-cleanup** — incomplete tasks past their deadline are automatically removed
-- **Completion tracking** — mark tasks done; analytics show real completion rate
+- **Task Board** view, filter by category, toggle deadline-only view, mark tasks Done / Undo
+- **Inline editor** edit text, category, and deadline directly on the board
+- **Auto-cleanup** incomplete tasks past their deadline are automatically removed
+- **Completion tracking** mark tasks done; analytics show real completion rate
 
 ### Analytics
 - Category distribution bar chart
@@ -64,7 +64,7 @@ No tags. No dropdowns. Just plain English.
 - Configurable pre-alert offset (10 min → 2 days)
 
 ### Appearance
-- **Light / Dark theme** — persisted across sessions
+- **Light / Dark theme** persisted across sessions
 - Responsive card-based layout
 
 ---
@@ -75,7 +75,7 @@ No tags. No dropdowns. Just plain English.
 smart_todo_beautiful_ui/
 │
 ├── app/
-│   └── app.py                  # Streamlit UI — all tabs, forms, board, analytics, settings
+│   └── app.py                  # Streamlit UI all tabs, forms, board, analytics, settings
 │
 ├── core/
 │   ├── __init__.py
@@ -181,7 +181,7 @@ Opens at **http://localhost:8501**
    - `"Submit assignment by Monday 11pm"`
    - `"Call dentist tomorrow morning"`
    - `"Buy groceries this weekend"`
-3. Click **✨ Analyze Task** — the NLP pipeline extracts the deadline, category, and entities
+3. Click **✨ Analyze Task** the NLP pipeline extracts the deadline, category, and entities
 4. Review or adjust the results, then click **💾 Save Task**
 
 ### Bulk Import
@@ -220,8 +220,8 @@ Upload a PDF in the **📄 Upload Document** panel → **🔍 Analyze PDF** → 
 | Layer | Technology |
 |-------|-----------|
 | UI | [Streamlit](https://streamlit.io/) |
-| NLP — Fuzzy Matching | [rapidfuzz](https://github.com/maxbachmann/RapidFuzz) |
-| NLP — Date Parsing | [python-dateutil](https://dateutil.readthedocs.io/) + custom regex |
+| NLP Fuzzy Matching | [rapidfuzz](https://github.com/maxbachmann/RapidFuzz) |
+| NLP Date Parsing | [python-dateutil](https://dateutil.readthedocs.io/) + custom regex |
 | OCR | [Tesseract](https://github.com/tesseract-ocr/tesseract) via [pytesseract](https://github.com/madmaze/pytesseract) |
 | PDF Extraction | [PyMuPDF](https://pymupdf.readthedocs.io/) + [pdfminer.six](https://pdfminersix.readthedocs.io/) |
 | Storage | SQLite (via Python `sqlite3`) |
@@ -231,7 +231,7 @@ Upload a PDF in the **📄 Upload Document** panel → **🔍 Analyze PDF** → 
 
 ## Academic Context
 
-This project was developed as part of the **Applied Natural Language Processing (AT2)** assessment. The NLP pipeline is intentionally rule-based to demonstrate foundational NLP concepts — tokenisation, pattern matching, entity extraction, and classification — without reliance on large pre-trained models.
+This project was developed as part of the **Applied Natural Language Processing (AT2)** assessment. The NLP pipeline is intentionally rule-based to demonstrate foundational NLP concepts tokenisation, pattern matching, entity extraction, and classification without reliance on large pre-trained models.
 
 ---
 
